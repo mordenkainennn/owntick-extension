@@ -1,0 +1,24 @@
+node_modules/
+dist/
+coverage/
+test-results/
+playwright-report/
+*.log
+.env
+.env.*
+!.env.example
+secrets/
+credentials/
+*.keystore
+*.jks
+*.p12
+*.pfx
+local.properties
+.DS_Store
+Thumbs.db
+
+
+# Internal materials must remain outside this repository
+/internal-docs/
+/OwnTick_Development_Spec.md
+/docs/OwnTick_Development_Spec.md
